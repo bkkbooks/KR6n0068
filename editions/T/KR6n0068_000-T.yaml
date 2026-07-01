@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6n0068/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 攝大乘論章卷第一
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T85/T85n2807.xml
+    old_id: T85n2807
+hash: sha256:f99ecd2b1ffacec8d3bdd6bd82cc8cb8f0d502cab9dfb3118cca934ae09b1449

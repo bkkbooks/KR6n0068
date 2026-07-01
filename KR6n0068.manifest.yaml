@@ -1,0 +1,42 @@
+canonical_identifier: bkk:krp/KR6n0068/v1
+canonical_location: https://kanripo.org/bkk/KR6n0068/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 攝大乘論章卷第一
+  identifiers:
+    alt_id:
+    - T85n2807
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T85/T85n2807.xml
+    old_id: T85n2807
+  edition:
+    short: bkk
+editions:
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6n0068_000.yaml, hash: 'sha256:f99ecd2b1ffacec8d3bdd6bd82cc8cb8f0d502cab9dfb3118cca934ae09b1449'}
+  - {seq: 1, filename: KR6n0068_001.yaml, hash: 'sha256:3a75c868c06cffa516f458c5858436dd3ba3eef769110c446ab515cddfe2e463'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6n0068_001.markers.yaml, hash: 'sha256:898a27fee85aaaf9cb972aa6f3677e518a872c57db9e4621eacf1faab24c2f23'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6n0068_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 17108
+  label: 攝大乘論章卷第一
+  type: juan
+  level: 1
+hash: sha256:aae843faf6fc8fe22db362dd1a4df5e30c193b7743c3d8f67d430c8b0aa60d30
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
