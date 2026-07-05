@@ -22,9 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6n0068_000.yaml, hash: 'sha256:f99ecd2b1ffacec8d3bdd6bd82cc8cb8f0d502cab9dfb3118cca934ae09b1449'}
-  - {seq: 1, filename: KR6n0068_001.yaml, hash: 'sha256:3a75c868c06cffa516f458c5858436dd3ba3eef769110c446ab515cddfe2e463'}
+  - {seq: 1, filename: KR6n0068_001.yaml, hash: 'sha256:db648bf18135d73bad1fa8e44d0d646c098b388ee1a23d9b5f72df4cd0b15bf3'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6n0068_001.markers.yaml, hash: 'sha256:898a27fee85aaaf9cb972aa6f3677e518a872c57db9e4621eacf1faab24c2f23'}
+  - {seq: 0, role: markers, filename: assets/KR6n0068_000.markers.yaml, hash: 'sha256:206245fc8fa95bf635ac725131ae6d982a689cd7f7ebc817709c805403353830'}
+  - {seq: 1, role: markers, filename: assets/KR6n0068_001.markers.yaml, hash: 'sha256:22b73dff78e1696d3ece4f07d24678f9fdfa4c2ec56418bda760b3fbd32678b5'}
 table_of_contents:
 - ref:
     seq: 1
@@ -36,7 +37,4 @@ table_of_contents:
   label: 攝大乘論章卷第一
   type: juan
   level: 1
-hash: sha256:aae843faf6fc8fe22db362dd1a4df5e30c193b7743c3d8f67d430c8b0aa60d30
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:cf43ced510fe4a498847f12680c467fd0a4c68fe47643108f0b0f238802cc4fb
