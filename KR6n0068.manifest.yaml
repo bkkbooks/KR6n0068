@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6n0068/v1
 canonical_location: https://kanripo.org/bkk/KR6n0068/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 攝大乘論章卷第一
   identifiers:
@@ -22,10 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6n0068_000.yaml, hash: 'sha256:f99ecd2b1ffacec8d3bdd6bd82cc8cb8f0d502cab9dfb3118cca934ae09b1449'}
-  - {seq: 1, filename: KR6n0068_001.yaml, hash: 'sha256:db648bf18135d73bad1fa8e44d0d646c098b388ee1a23d9b5f72df4cd0b15bf3'}
+  - {seq: 1, filename: KR6n0068_001.yaml, hash: 'sha256:5cb7ab8c9d1a984028941206fd59211625be5921b4d5936c629b99f870205fa3'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6n0068_000.markers.yaml, hash: 'sha256:206245fc8fa95bf635ac725131ae6d982a689cd7f7ebc817709c805403353830'}
-  - {seq: 1, role: markers, filename: assets/KR6n0068_001.markers.yaml, hash: 'sha256:22b73dff78e1696d3ece4f07d24678f9fdfa4c2ec56418bda760b3fbd32678b5'}
+  - {seq: 1, role: markers, filename: assets/KR6n0068_001.markers.yaml, hash: 'sha256:7c3eaa81ba96db930eafa604a756b91a94957c69a411d38fbf0c36e078349691'}
 table_of_contents:
 - ref:
     seq: 1
@@ -37,4 +37,7 @@ table_of_contents:
   label: 攝大乘論章卷第一
   type: juan
   level: 1
-hash: sha256:cf43ced510fe4a498847f12680c467fd0a4c68fe47643108f0b0f238802cc4fb
+hash: sha256:31e301681c940f4e14ef05799eb4953aa962ccdea197e5a9bfc109c53b91ea13
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
